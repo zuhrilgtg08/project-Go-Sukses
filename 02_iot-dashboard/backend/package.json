@@ -1,0 +1,18 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "IoT Air Monitoring backend - MQTT to Firestore bridge",
+  "main": "mqtt-firestore.js",
+  "scripts": {
+    "start": "node mqtt-firestore.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "firebase-admin": "^13.10.0",
+    "mqtt": "^5.15.1"
+  }
+}
